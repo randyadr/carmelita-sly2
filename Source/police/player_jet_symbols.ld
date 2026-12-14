@@ -1,0 +1,26 @@
+/* Exact v1470 native engine RVAs, individually disassembled before hooking. */
+pj_old_can = 0x2017a0;
+pj_is_class = 0xe3660;
+pj_jump_can = 0x2c9c30;
+pj_jump_kind = 0x2ceb50;
+pj_old_drain = 0x1fdd80;
+pj_set_slot = 0x200a70;
+pj_old_menu = 0x172e40;
+pj_item_emplace = 0x168620;
+pj_item_destroy = 0x165e30;
+pj_ability_mask = 0x1fd410;
+pj_bentley = 0x2253f0;
+pj_start_return = 0x1ff648;
+pj_start_continue = 0x1ff608;
+pj_native_duration = 0x98da10;
+pj_native_horizontal = 0x98d940;
+pj_native_vertical = 0x98d910;
+pj_anim_tail = 0x2cc732;
+pj_anim_continue = 0x2ccd68;
+pj_sound_event = 0x93960;
+pj_part_aseg = 0x221d40;
+pj_emitters = 0x1408af0;
+pj_emitter_float = 0x1b2b30;
+pj_emit = 0x1b2a60;
+pj_mat_lo = 0x2be010;
+pj_find_xf = 0x5ba20;

@@ -1,0 +1,3 @@
+#define HOLD_BYTES 815
+#define LEAP_BYTES 8725
+#define JUMP_CHANNELS 39

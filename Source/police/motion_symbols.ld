@@ -1,0 +1,22 @@
+mm_pup = 0x14b12e0;
+mm_hybrid_pose = 0x93e2e0;
+mm_safehouse = 0x14b12bb;
+mm_outfit = 0x93ecb4;
+mm_world = 0x14bf870;
+mm_actor = 0xfa90;
+mm_is_hybrid = 0x3c6f80;
+mm_aim = 0x3ca320;
+mm_shooting = 0x3c9d00;
+mm_booty_map = 0x14058c0;
+mm_attachment = 0xd08e0;
+mm_old_draw = 0xcf730;
+mm_old_solve = 0x7d3690;
+mm_sin = 0x7c2f20;
+mm_cos = 0x7c2fa0;
+mm_rope_foot_a_resume = 0x3fb786;
+mm_rope_foot_b_resume = 0x3ff0d3;
+mm_set_bone = 0x3db540;
+
+mm_sly_end = 0x3a9a80;
+wire_carried = 0x3cb260;
+tango_original = 0x3cc740;

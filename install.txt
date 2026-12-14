@@ -1,0 +1,181 @@
+CARMELITA FOR SLY 2    /    v0.155.5    /    Randyadr
+Windows x64    /    Standard edition
+
+INSTALL OR UPDATE
+
+1. Close the game and the launcher. Open the ZIP.
+2. Drag BOTH items (Carmelita.exe and bin) into the SafeHouse folder
+   where you see bin and data. Merge bin and replace matching mod files.
+3. Double-click Carmelita.exe next to bin. Press F9 for settings.
+
+This is a complete mod for Windows x64 and SafeHouse 0.4.165. Run Sly 2
+through SafeHouse once to make sure your own game data is ready.
+
+The new launcher also replaces the older copies in bin and
+bin\Carmelita-SFW so existing shortcuts to those locations can still
+work. All three start the same game. Keep your profiles and INI files.
+
+If a message still says "Carmelita 0.153.3", open Carmelita.exe next
+to bin directly. Right-click it and check Properties > Details. The
+product version should read 0.155.5. If it does, update your shortcut
+to this file. If it doesn't, extract both items again and choose Replace.
+
+The launcher looks for the local Sly 2 installation and existing user folder.
+If no profile or Sly 2 user folder exists, it passes the SafeHouse folder to
+the game. The game keeps its separate Carmelita-Profile there. To choose
+different folders, hold Shift when opening Carmelita.exe.
+
+If the launcher cannot identify the game data, select the Sly 2 extraction
+containing extraction_manifest.json. If several custom user folders match,
+choose your usual Sly 2 user folder. For a launch error, check the version
+and the file named by the error. The game log is bin\Carmelita_LastLaunch.log.
+
+WHAT CHANGED IN 0.155.5
+
+Carried treasure follows the same back position as Carmelita during
+Experimental Rope Walk 1, Experimental Rope Walk 2 and High Heels
+Ropewalk. The walking animations and treasure pickup rules are unchanged.
+
+The Tango gloves now tone down stray blue patches. The hand pose and
+finger animations are unchanged.
+
+PREVIOUS UPDATES AND SETTINGS
+
+In Call Backup > Whole gang, Murray stays closer and turns toward you
+if he runs in place or sideways on clear ground. If he still gets stuck,
+he can rejoin you on open ground after about a second and a half.
+
+Call Backup defaults to Interpol Officers. The officers can now back
+out from under a roof, fly around a wall or over it, and look for a
+different landing spot. Your saved backup choice still applies.
+
+Choose a hairstyle once in F9 or at the safehouse. Your choice applies
+to all three outfits. The menu remembers it while a style loads, and the
+game retries the selected style when you enter another scene. Keep the
+same SafeHouse profile when upgrading. Keep Carmelita_Hair.ini and
+Carmelita_Hair_Last.ini if present. The second file is a fallback if
+the first file could not be updated.
+
+Open F9 > Animations > Rope walk. Use left or right to change styles.
+
+  Default 1                 Original 0.154.2 walk.
+  Default 1.5               Default 1 with adjusted knees and feet.
+  Default 2                 Original 0.154.3 walk.
+  Experimental Rope Walk 1  Default. Restores the 0.155.1 walk.
+  Experimental Rope Walk 2  The 0.155.2 walk with earlier foot lift.
+  High Heels Ropewalk       Original High Heels style.
+
+The previous Experimental selection opens as Experimental Rope Walk 1.
+Other saved styles stay selected. Walk and Run remain independent.
+
+ALSO INCLUDED FROM 0.154.4
+
+Tap Triangle to enter aim mode. When the reticle locks onto a guard,
+press Square to fire. Each shock follows the guard selected at release.
+Moving the reticle afterward leaves that shot on its original target.
+Walls can still block shots. L2 by itself keeps the usual aiming behavior.
+
+Stealth Slide is the default on a new profile. To switch an existing
+profile, select Stealth Slide under F9 > Easter Eggs > Skateboard.
+Close F9 to save your choice. Both boards are still available.
+
+Rope walking now uses a lower passing step and a steadier hip height.
+One boot stays on the line when the firing clip raises both feet.
+The pistol and wrist turn together. Carmelita hangs slightly lower
+from ledges to straighten her elbows while keeping both hands planted.
+
+Battery pickups have a charcoal case, gold lightning bolt and green gauge
+modeled from Sly 3 gameplay screenshots. They keep their original size,
+collection range and refill settings.
+
+AIM CONTROLS FROM 0.154.2
+
+On a tightrope or spire, hold L2 to aim or tap Triangle to toggle
+aim. Press Square to fire. Release L2 or tap Triangle a second time
+to stop the corresponding aim mode. In gadget mode, equip the Shock
+Pistol in any slot first. The assigned button also works for aiming.
+Pistol-only mode accepts both controls in these positions.
+
+RETAINED FROM 0.154.0
+
+Carmelita's knees now absorb more of the bounce as she steps onto a
+rope and shifts between boots. The rope still controls her movement.
+
+Both hands reach slightly farther outward to meet the paraglider straps.
+The grip widens as the custom canopy opens and relaxes as it folds.
+
+JUMPS AND GLIDING
+
+Hold Circle on the ground to crouch, then press X to jump. Carmelita
+uses her Sly 3 crouch, takeoff, flip and landing. Release Circle to
+cancel before jumping. Jump height and movement still follow Sly 2.
+
+During hook swings, the glove leans toward the forearm and her fingers
+curl farther around the shaft. The elbow stays bent overhead.
+
+Once you unlock the paraglider, hold R1 in midair. The custom canopy
+unfolds from her hands and folds back on release. The original breakup
+effect still plays. Reopening during the fold resumes the transition.
+
+OTHER FEATURES
+
+Press F9 and expand Animations. Use Left or Right on
+Walk animation or Run animation. Each accepts Original (Sly 2) or
+Sly 3. Both start on Sly 3 as in 0.153.7. Mix them however you like.
+Each change saves automatically in your profile.
+
+Skip startup menus defaults to Off. If you previously saved On, turn it
+off once in F9 to see the startup screens.
+
+Carmelita opens and closes her mouth during Sly's Binocucom lines.
+The jaw follows dialogue timing with an approximate speaking rhythm.
+The original dialogue audio is unchanged.
+
+The wide Gadget Grid cleans up dark fragments along the curved edge
+next to Carmelita's hair, keeping the thin outline.
+
+CONTROLS AND CHARACTER CHANGES
+
+F1 toggles free camera. F9 opens Carmelita settings. F10 opens the
+debug menu. The mod starts with the port's debug keys enabled. This
+does not change the stock game's Debug Mode.ini.
+
+Binocucom follows the active character. Carmelita replaces Sly in calls
+while you play as her. Sly keeps his own appearance while you play as
+him. The separate Replace Sly by default gameplay choice remains in F9.
+
+Mirror gun arm pose has been removed. Both old menu preferences are
+ignored, so no settings reset is needed.
+
+This release keeps launcher 0.153.3b's DLL compatibility checks. Use
+the runtime files from a trusted SafeHouse installation.
+
+The Carmelita health emblem, ammo and aiming HUD now check which character
+is active. Switching back to Sly restores his HUD.
+
+Voice / Sound
+  Sly 3 "Carmelita Voice" toggles Sly 3 effort sounds. Turn it on to
+  reveal Preview Sly 3. Story dialogue stays the same.
+
+Easter Eggs
+  Magnet Pole   Expand to assign Bentley's pole.
+  Skateboard    Use Left or Right for Original Board, KH II Board or
+                Stealth Slide (default). Close F9 to save the choice.
+  Jetpack       Expand to equip or tune the Hover Pack for Sly or Carmelita.
+
+UNINSTALL
+
+Close the game and launcher. Remove only these files from SafeHouse.
+
+Carmelita.exe
+bin\Carmelita.exe
+bin\Carmelita-SFW\Carmelita.exe
+bin\Carmelita-Game.exe
+bin\Carmelita-SFW.edition
+bin\Carmelita_JobComplete.frames
+bin\Sly2-Official-Carmelita.exe
+bin\Carmelita_Readme.txt
+bin\Carmelita_Credits_and_Notices.txt
+
+Keep the bin folder, game files, DLLs, settings and saves.
+

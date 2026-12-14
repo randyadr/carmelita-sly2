@@ -1,0 +1,62 @@
+{
+  "name": "Carmelita for Sly 2",
+  "author": "Randyadr",
+  "version": "0.155.5",
+  "edition": "Standard",
+  "platform": "windows-x64",
+  "safehouseBaseline": "0.4.165",
+  "entryPoint": "Carmelita.exe",
+  "workingDirectory": ".",
+  "arguments": [],
+  "stockMarker": "bin/Sly2-Release.exe",
+  "required": [
+    "Carmelita.exe",
+    "bin/Carmelita-Game.exe",
+    "bin/Carmelita-SFW.edition",
+    "bin/Carmelita_JobComplete.frames",
+    "bin/Sly2-Official-Carmelita.exe"
+  ],
+  "archive": {
+    "filename": "Carmelita_Sly2_0.155.5_GameBanana_Randyadr.zip",
+    "bytes": 60207679,
+    "sha256": "4600084d365cc50a7f1ac2cd9b4a2787ac544161b656a66ad7b86269ec7eb8c5",
+    "files": {
+      "Carmelita.exe": {
+        "bytes": 159232,
+        "sha256": "da55a52e22686386c8c6ea68f7a315b49ee2f17c66b0bf528c416a4246905944"
+      },
+      "bin/Carmelita.exe": {
+        "bytes": 159232,
+        "sha256": "da55a52e22686386c8c6ea68f7a315b49ee2f17c66b0bf528c416a4246905944"
+      },
+      "bin/Carmelita-Game.exe": {
+        "bytes": 93504000,
+        "sha256": "017538603474b1c1e27711584e792546627bbf3010d17bba6818b4a60932868d"
+      },
+      "bin/Carmelita-SFW.edition": {
+        "bytes": 22,
+        "sha256": "0ae8278e89b6d6733b2d9c919a74e0c085476e014563b7a60aabae73841afca6"
+      },
+      "bin/Carmelita_JobComplete.frames": {
+        "bytes": 26592740,
+        "sha256": "b0661697897207bd752b19084d4d9c25f06164def62fc354d9834343f51861e3"
+      },
+      "bin/Sly2-Official-Carmelita.exe": {
+        "bytes": 29528576,
+        "sha256": "b70339f54e6fa16aeca5a307a37d89eb5664db0cb05e1a6ddd6f2b5866e896fa"
+      },
+      "bin/Carmelita_Readme.txt": {
+        "bytes": 12229,
+        "sha256": "3e78ff6a4df8a783af5cbb9e7263f7039b7e98ba7077b69d0a68036d8769cb20"
+      },
+      "bin/Carmelita_Credits_and_Notices.txt": {
+        "bytes": 257216,
+        "sha256": "d2c428505b75b4d5190d0b4f5605521bfbd2847cf77cd852db0034bb8ba32019"
+      },
+      "bin/Carmelita-SFW/Carmelita.exe": {
+        "bytes": 159232,
+        "sha256": "da55a52e22686386c8c6ea68f7a315b49ee2f17c66b0bf528c416a4246905944"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+LIBRARY KERNEL32.dll
+EXPORTS
+GetModuleFileNameW
+GetFileAttributesW
+GetPrivateProfileStringW
+WritePrivateProfileStringW
+GetEnvironmentVariableW
+CreateProcessW
+CloseHandle
+ExitProcess
+GetLastError
+CreateFileW
+WaitForSingleObject
+GetExitCodeProcess
+
+
+ReadFile
+FindFirstFileW
+FindNextFileW
+FindClose
+GetFileSizeEx
+CreateFileMappingW
+MapViewOfFile
+UnmapViewOfFile
